@@ -31,8 +31,6 @@ project:
   github: https://github.com/berkeley-cdss/curriculum-guide
   license:
     content: CC-BY-4.0
-  jupyter:
-    lite: true
   abbreviations:
     CDSS: College of Computing, Data Science, and Society
     BIDS: Berkeley Institute of Data Science
