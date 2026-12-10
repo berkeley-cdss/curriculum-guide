@@ -5,23 +5,29 @@ project:
   title: UC Berkeley Data Science Curriculum Guide
   # description:
   # keywords: []
+  affiliations:
+    - id: ucb-rtl
+      institution: University of California at Berkeley
+      department: Research, Teaching, and Learning
+    - id: ucb-stat
+      institution: University of California at Berkeley
+      department: Statistics
+    - id: ucb-dsus
+      institution: University of California at Berkeley
+      department: DSUS
   authors:
   - name: Balaji Alwar
     email: balajialwar@berkeley.edu
     affiliations:
-      - id: ucb
-        institution: University of California at Berkeley
-        department: Research, Teaching, and Learning
+      - ucb-rtl
   - name: Ryan Lovett
     email: rylo@berkeley.edu
     affiliations:
-      - id: ucb
-        department: Statistics
+      - ucb-stat
   - name: Eric Van Dusen
     email: ericvd@berkeley.edu
     affiliations:
-      - id: ucb
-        department: DSUS
+      - ucb-dsus
   github: https://github.com/berkeley-cdss/curriculum-guide
   license:
     content: CC-BY-4.0
