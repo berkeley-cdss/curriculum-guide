@@ -5,23 +5,29 @@ project:
   title: UC Berkeley Data Science Curriculum Guide
   # description:
   # keywords: []
+  affiliations:
+    - id: ucb-rtl
+      institution: University of California at Berkeley
+      department: Research, Teaching, and Learning
+    - id: ucb-stat
+      institution: University of California at Berkeley
+      department: Statistics
+    - id: ucb-dsus
+      institution: University of California at Berkeley
+      department: DSUS
   authors:
   - name: Balaji Alwar
     email: balajialwar@berkeley.edu
     affiliations:
-      - id: ucb
-        institution: University of California at Berkeley
-        department: Research, Teaching, and Learning
+      - ucb-rtl
   - name: Ryan Lovett
     email: rylo@berkeley.edu
     affiliations:
-      - id: ucb
-        department: Statistics
+      - ucb-stat
   - name: Eric Van Dusen
     email: ericvd@berkeley.edu
     affiliations:
-      - id: ucb
-        department: DSUS
+      - ucb-dsus
   github: https://github.com/berkeley-cdss/curriculum-guide
   license:
     content: CC-BY-4.0
@@ -118,7 +124,6 @@ project:
       - file: connector/instructor/logistics.md
       - file: connector/instructor/syllabus-design.md
       - file: connector/instructor/student-help.md
-      - file: connector/instructor/communication-channels.md
       - file: connector/instructor/checklist.md
     - title: Creating a Module
       children:

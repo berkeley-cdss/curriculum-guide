@@ -33,7 +33,7 @@ If you prefer to download specific folders individually, use the "Download as an
 
 If you are using the Jupyter Notebook interface, you can easily download all your files using one of the options mentioned above by navigating to the tree view. To access your hub's tree interface, use the following URL format:
 
-```{code}
+```{code} text
 <HUB_URL>/user/<YOUR_USERNAME>/tree
 ```
 For example, if your username is bawar, you can access the tree interface in Data 100 hub via:
